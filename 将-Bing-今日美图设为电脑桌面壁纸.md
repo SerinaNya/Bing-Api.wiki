@@ -22,7 +22,7 @@ Wallpaper Engine ( Steam 有售，国区价格￥18，商店页面[戳这里](ht
 
 ![改名](https://www.littleqiu.net/wp-content/uploads/2017/06/图像-6.png)
 
-使用 [Notepad++](https://notepad-plus-plus.org/) 打开，将以下内容输入并保存：
+使用 **[Notepad++](https://notepad-plus-plus.org) ** 或其他**代码编辑器**打开，将以下内容输入并保存：
 
 ```
 <html>
